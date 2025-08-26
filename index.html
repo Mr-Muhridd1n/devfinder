@@ -1,0 +1,77 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vite + TS</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body data-theme="dark">
+    <div id="app">
+      <div class="container devfinder__container">
+        <div class="header">
+          <h1>devfinder</h1>
+          <div class="mode-container">
+            <span id="mode" class="mode">Dark</span>
+            <img
+              id="mode-icon"
+              class="mode-icon"
+              src="./images/dark-mood.svg"
+              alt=""
+            />
+          </div>
+        </div>
+        <form class="form" action="">
+          <img src="./images/search-icon.svg" alt="" />
+          <input type="text" placeholder="Search GitHub username…" />
+          <span id="notusername" class="not-username">No results</span>
+          <button>Search</button>
+        </form>
+        <div class="user-info">
+          <img id="user-infoimage" src="./images/defaulte-avatar.svg" alt="" />
+          <div class="user-info__body">
+            <div class="user-info__body-main">
+              <h3 id="name">The Octocat</h3>
+              <span id="username">@octocat</span>
+              <span id="joined">Joined 25 Jan 2011</span>
+              <p id="bio">This profile has no bio</p>
+            </div>
+            <div class="user-info__body-stats">
+              <div class="user-info__body-stats-repo">
+                <span id="">Repos</span>
+                <p id="repo">8</p>
+              </div>
+              <div class="user-info__body-stats-followers">
+                <span id="">Followers</span>
+                <p id="followers">3938</p>
+              </div>
+              <div class="user-info__body-stats-following">
+                <span id="">Following</span>
+                <p id="following">9</p>
+              </div>
+            </div>
+            <div class="user-info__body-extra">
+              <div class="user-info__body-extra-location">
+                <img src="./images/location.svg" alt="" />
+                <p id="location">San Francisco</p>
+              </div>
+              <div class="user-info__body-extra-twitter">
+                <img src="./images/twitter.svg" alt="" />
+                <a href="#" id="twitter">Not Available</a>
+              </div>
+              <div class="user-info__body-extra-blog">
+                <img src="./images/link.svg" alt="" />
+                <a href="https://github.blog" id="blog">https://github.blog</a>
+              </div>
+              <div class="user-info__body-extra-company">
+                <img src="./images/company.svg" alt="" />
+                <p id="company">@github</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
